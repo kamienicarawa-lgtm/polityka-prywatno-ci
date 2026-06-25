@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polityka prywatności</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --accent: #1a3a5c;
+    --text: #2b2f36;
+    --muted: #5b6470;
+    --border: #e3e6ea;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  header h1 {
+    font-size: 2rem;
+    color: var(--accent);
+    margin: 0 0 8px;
+  }
+  header p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.95rem;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 32px 36px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+  }
+  h2 {
+    color: var(--accent);
+    font-size: 1.2rem;
+    margin: 32px 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--border);
+  }
+  h2:first-of-type { margin-top: 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .admin {
+    background: #f7f9fb;
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 4px 0 8px;
+  }
+  .admin strong { color: var(--accent); }
+  a { color: var(--accent); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Polityka prywatności</h1>
+      <p>Informacja o przetwarzaniu danych osobowych</p>
+    </header>
+
+    <div class="card">
+      <h2>Administrator danych osobowych</h2>
+      <p>Administratorem Państwa danych osobowych jest:</p>
+      <div class="admin">
+        <strong>Adam Czech</strong><br>
+        tel.: [numer telefonu]<br>
+        e-mail: <a href="mailto:kamienicarawa@gmail.com">kamienicarawa@gmail.com</a>
+      </div>
+
+      <h2>Jakie dane przetwarzamy?</h2>
+      <p>Za pośrednictwem formularza kontaktowego przetwarzamy następujące dane osobowe:</p>
+      <ul>
+        <li>imię i nazwisko,</li>
+        <li>numer telefonu.</li>
+      </ul>
+
+      <h2>Cel przetwarzania danych</h2>
+      <p>Dane osobowe są przetwarzane wyłącznie w celu:</p>
+      <ul>
+        <li>kontaktu z osobą zainteresowaną ofertą sprzedaży nieruchomości,</li>
+        <li>udzielenia informacji dotyczących nieruchomości,</li>
+        <li>prowadzenia rozmów związanych z jej sprzedażą.</li>
+      </ul>
+
+      <h2>Podstawa prawna</h2>
+      <p>Podstawą przetwarzania danych jest zgoda osoby, której dane dotyczą (art. 6 ust. 1 lit. a RODO).</p>
+      <p>Podanie danych jest dobrowolne, jednak niezbędne do nawiązania kontaktu.</p>
+
+      <h2>Okres przechowywania danych</h2>
+      <p>Dane będą przetwarzane przez okres niezbędny do prowadzenia kontaktu dotyczącego sprzedaży nieruchomości lub do momentu wycofania zgody.</p>
+
+      <h2>Odbiorcy danych</h2>
+      <p>Dane nie będą sprzedawane ani udostępniane osobom trzecim, z wyjątkiem przypadków wynikających z obowiązujących przepisów prawa lub podmiotów świadczących usługi niezbędne do obsługi formularza kontaktowego (np. Meta Platforms Ireland Limited).</p>
+
+      <h2>Prawa osoby, której dane dotyczą</h2>
+      <p>Przysługuje Państwu prawo do:</p>
+      <ul>
+        <li>dostępu do swoich danych,</li>
+        <li>sprostowania danych,</li>
+        <li>usunięcia danych,</li>
+        <li>ograniczenia przetwarzania,</li>
+        <li>cofnięcia zgody w dowolnym momencie,</li>
+        <li>wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych.</li>
+      </ul>
+      <p>W sprawach związanych z przetwarzaniem danych osobowych można skontaktować się z administratorem pod wskazanym wyżej numerem telefonu lub adresem e-mail.</p>
+    </div>
+
+    <footer>© <span id="year"></span> Adam Czech. Wszelkie prawa zastrzeżone.</footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
